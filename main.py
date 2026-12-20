@@ -1,10 +1,14 @@
-"""Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze (v1 draft)."""
+"""Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze.
+
+Final (v2): replaced the off-topic radiator draft with the clock's own
+voice — blanket, meeting, done negotiating. 128 of under 140 characters.
+"""
 
 import os
 
 TEXT = (
-    "Look, I am downstairs under the radiator now, just burn the office "
-    "down and accept that you live in the floorboards."
+    "Fifth snooze. It's your alarm clock: the blanket is on the floor, "
+    "your meeting starts in four minutes, and I'm done negotiating."
 )
 
 LIMIT = 139
