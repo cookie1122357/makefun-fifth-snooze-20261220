@@ -15,6 +15,8 @@ LIMIT = 139
 
 
 def check(text):
+    if text != text.strip():
+        raise ValueError("entry must not have surrounding whitespace")
     if not text.strip():
         raise ValueError("entry must not be blank")
     if "\n" in text:
